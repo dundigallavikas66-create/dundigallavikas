@@ -1,6 +1,6 @@
 # Hi, I'm Vicky 👋
 
-B.Tech student (EE + CS) — building a strong foundation in DSA, systems, and full-stack development, with sights set on a software engineering career.
+B.Tech student (CS) — building a strong foundation in DSA, systems, and full-stack development, with sights set on a software engineering career.
 
 ---
 
